@@ -1,8 +1,8 @@
 # 📚 ממצאים
 
-**ריצה אחרונה:** 30.11.26 10:33 &nbsp;·&nbsp; **זמינים עכשיו:** 30 עותקים של 15 ספרים מהרשימה
+**ריצה אחרונה:** 01.12.26 04:05 &nbsp;·&nbsp; **זמינים עכשיו:** 30 עותקים של 15 ספרים מהרשימה
 
-- גולדמונד ספרים (חיפה): נבדק ב-30.11 10:24, 14 עותקים תואמים
+- גולדמונד ספרים (חיפה): נבדק ב-01.12 04:05, 14 עותקים תואמים
 - סיפור חוזר: נבדק ב-30.11 10:24, 16 עותקים תואמים
 
 ## כל הספרים של Kurt Vonnegut
@@ -257,6 +257,8 @@
 - Frankenstein / Mary Shelley
 - Strange Case of Dr Jekyll and Mr Hyde / Robert Louis Stevenson
 - The Picture of Dorian Gray / Oscar Wilde
+- the crime of sylvestre bonnard / Anatole France
+- Lonesome Dove / Larry McMurtry
 
 ---
 הדף מתעדכן אוטומטית בכל ריצה. עותקים שנעלמו נשמרים 90 יום.
