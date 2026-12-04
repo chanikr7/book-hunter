@@ -1,9 +1,9 @@
 # 📚 ממצאים
 
-**ריצה אחרונה:** 03.12.26 09:31 &nbsp;·&nbsp; **זמינים עכשיו:** 31 עותקים של 15 ספרים מהרשימה
+**ריצה אחרונה:** 04.12.26 10:06 &nbsp;·&nbsp; **זמינים עכשיו:** 34 עותקים של 15 ספרים מהרשימה
 
-- גולדמונד ספרים (חיפה): נבדק ב-03.12 09:22, 14 עותקים תואמים
-- סיפור חוזר: נבדק ב-03.12 09:22, 17 עותקים תואמים
+- גולדמונד ספרים (חיפה): נבדק ב-04.12 09:56, 14 עותקים תואמים
+- סיפור חוזר: נבדק ב-04.12 09:56, 20 עותקים תואמים
 
 ## כל הספרים של Kurt Vonnegut
 
@@ -41,6 +41,14 @@
 | The Periodic Table | סיפור חוזר | 25 | 05.11.26 13:41 | 10.11.26 09:27 |
 
 </details>
+
+## His Dark Materials / Philip Pullman
+
+| ✅ זמין | מחבר | מחיר | פרטים | איפה | נמצא לראשונה |
+|---|---|---|---|---|---|
+| His Dark Materials – book three The Amber Spyglass | Philip Pullman | 25 | Yearling Books , 2012 | [סיפור חוזר](https://rebooks.org.il/product/his-dark-materials-book-three-the-amber-spyglass/), סניף פתח תקווה | 04.12.26 10:06 |
+| His Dark Materials – book two The Subtle Knife | Philip Pullman | 25 | Yearling Books , 2012 | [סיפור חוזר](https://rebooks.org.il/product/his-dark-materials-book-two-the-subtle-knife-2/), סניף פתח תקווה | 04.12.26 10:06 |
+| His Dark Materials – book one The Golden Compass | Philip Pullman | 25 | Yearling Books , 2012 | [סיפור חוזר](https://rebooks.org.il/product/his-dark-materials-book-one-the-golden-compass-2/), סניף פתח תקווה | 04.12.26 10:06 |
 
 ## The Hundred-Year-Old Man Who Climbed Out the Window and Disappeared / Jonas Jonasson
 
@@ -83,9 +91,13 @@
 
 ## העולם של אתמול / סטפן צווייג
 
-| ✅ זמין | מחבר | מחיר | פרטים | איפה | נמצא לראשונה |
-|---|---|---|---|---|---|
-| העולם של אתמול | סטפן צוויג | 25 | הוצאת מחברות לספרות , 2012 | [סיפור חוזר](https://rebooks.org.il/product/%d7%94%d7%a2%d7%95%d7%9c%d7%9d-%d7%a9%d7%9c-%d7%90%d7%aa%d7%9e%d7%95%d7%9c-6/), סניף באר שבע | 03.12.26 09:31 |
+<details><summary>❌ עותקים שנעלמו (כנראה נמכרו)</summary>
+
+| כותר | חנות | מחיר | נמצא | נעלם |
+|---|---|---|---|---|
+| העולם של אתמול | סיפור חוזר | 25 | 03.12.26 09:31 | 04.12.26 10:06 |
+
+</details>
 
 ## הטבלה המחזורית / פרימו לוי
 
@@ -154,6 +166,7 @@
 
 | ✅ זמין | מחבר | מחיר | פרטים | איפה | נמצא לראשונה |
 |---|---|---|---|---|---|
+| האדם מחפש משמעות | ויקטור פראנקל | 25 | דביר , 1981, 2001 | [סיפור חוזר](https://rebooks.org.il/product/%d7%94%d7%90%d7%93%d7%9d-%d7%9e%d7%97%d7%a4%d7%a9-%d7%9e%d7%a9%d7%9e%d7%a2%d7%95%d7%aa-9/), סניף כפר סבא | 04.12.26 10:06 |
 | האדם מחפש משמעות | ויקטור פראנקל (פרנקל) | 35.1 | טוב | [גולדמונד ספרים (חיפה)](https://files.goldmundbooks.com/catalog_cart.html), חיפה, עקרון 6 (שוק תלפיות) | 26.11.26 23:33 |
 | האדם מחפש משמעות - מהדורה ראשונה | ויקטור פראנקל (פרנקל) | 35.1 | טוב | [גולדמונד ספרים (חיפה)](https://files.goldmundbooks.com/catalog_cart.html), חיפה, עקרון 6 (שוק תלפיות) | 24.11.26 01:54 |
 
@@ -242,7 +255,6 @@
 - Gödel Escher Bach / Douglas Hofstadter
 - The World of Yesterday / Stefan Zweig
 - DPs: Europe's Displaced Persons 1945-51 / Mark Wyman
-- His Dark Materials / Philip Pullman
 - Seven Pillars of Wisdom / T. E. Lawrence
 - Mother Night / Kurt Vonnegut
 - Absalom Absalom! / William Faulkner
