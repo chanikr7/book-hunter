@@ -1,9 +1,9 @@
 # 📚 ממצאים
 
-**ריצה אחרונה:** 04.12.26 22:52 &nbsp;·&nbsp; **זמינים עכשיו:** 34 עותקים של 15 ספרים מהרשימה
+**ריצה אחרונה:** 05.12.26 09:55 &nbsp;·&nbsp; **זמינים עכשיו:** 30 עותקים של 14 ספרים מהרשימה
 
-- גולדמונד ספרים (חיפה): נבדק ב-04.12 22:52, 14 עותקים תואמים
-- סיפור חוזר: נבדק ב-04.12 09:56, 20 עותקים תואמים
+- גולדמונד ספרים (חיפה): נבדק ב-05.12 09:47, 14 עותקים תואמים
+- סיפור חוזר: נבדק ב-05.12 09:47, 16 עותקים תואמים
 
 ## כל הספרים של Kurt Vonnegut
 
@@ -44,11 +44,15 @@
 
 ## His Dark Materials / Philip Pullman
 
-| ✅ זמין | מחבר | מחיר | פרטים | איפה | נמצא לראשונה |
-|---|---|---|---|---|---|
-| His Dark Materials – book one The Golden Compass | Philip Pullman | 25 | Yearling Books , 2012 | [סיפור חוזר](https://rebooks.org.il/product/his-dark-materials-book-one-the-golden-compass-2/), סניף פתח תקווה | 04.12.26 10:06 |
-| His Dark Materials – book two The Subtle Knife | Philip Pullman | 25 | Yearling Books , 2012 | [סיפור חוזר](https://rebooks.org.il/product/his-dark-materials-book-two-the-subtle-knife-2/), סניף פתח תקווה | 04.12.26 10:06 |
-| His Dark Materials – book three The Amber Spyglass | Philip Pullman | 25 | Yearling Books , 2012 | [סיפור חוזר](https://rebooks.org.il/product/his-dark-materials-book-three-the-amber-spyglass/), סניף פתח תקווה | 04.12.26 10:06 |
+<details><summary>❌ עותקים שנעלמו (כנראה נמכרו)</summary>
+
+| כותר | חנות | מחיר | נמצא | נעלם |
+|---|---|---|---|---|
+| His Dark Materials – book one The Golden Compass | סיפור חוזר | 25 | 04.12.26 10:06 | 05.12.26 09:55 |
+| His Dark Materials – book two The Subtle Knife | סיפור חוזר | 25 | 04.12.26 10:06 | 05.12.26 09:55 |
+| His Dark Materials – book three The Amber Spyglass | סיפור חוזר | 25 | 04.12.26 10:06 | 05.12.26 09:55 |
+
+</details>
 
 ## The Hundred-Year-Old Man Who Climbed Out the Window and Disappeared / Jonas Jonasson
 
@@ -167,13 +171,13 @@
 
 | ✅ זמין | מחבר | מחיר | פרטים | איפה | נמצא לראשונה |
 |---|---|---|---|---|---|
-| האדם מחפש משמעות | ויקטור פראנקל | 25 | דביר , 1981, 2001 | [סיפור חוזר](https://rebooks.org.il/product/%d7%94%d7%90%d7%93%d7%9d-%d7%9e%d7%97%d7%a4%d7%a9-%d7%9e%d7%a9%d7%9e%d7%a2%d7%95%d7%aa-9/), סניף כפר סבא | 04.12.26 10:06 |
 | האדם מחפש משמעות | ויקטור פראנקל (פרנקל) | 35.1 | טוב | [גולדמונד ספרים (חיפה)](https://files.goldmundbooks.com/catalog_cart.html), חיפה, עקרון 6 (שוק תלפיות) | 26.11.26 23:33 |
 
 <details><summary>❌ עותקים שנעלמו (כנראה נמכרו)</summary>
 
 | כותר | חנות | מחיר | נמצא | נעלם |
 |---|---|---|---|---|
+| האדם מחפש משמעות | סיפור חוזר | 25 | 04.12.26 10:06 | 05.12.26 09:55 |
 | האדם מחפש משמעות - מהדורה ראשונה | גולדמונד ספרים (חיפה) | 35.1 | 24.11.26 01:54 | 04.12.26 22:52 |
 | האדם מחפש משמעות | גולדמונד ספרים (חיפה) | 35.2 | 11.11.26 21:37 | 26.11.26 23:33 |
 | האדם מחפש משמעות | סיפור חוזר | 25 | 25.11.26 10:45 | 26.11.26 10:27 |
