@@ -12,6 +12,6 @@ class SkipRun(Exception):
     """המקור לא נבדק בריצה הזו (למשל כי הוא נבדק רק פעמיים ביום)."""
 
 
-from . import goldmund, rebooks  # noqa: E402
+from . import goldmund, obook, rebooks  # noqa: E402
 
-SOURCES = [goldmund, rebooks]
+SOURCES = [goldmund, rebooks, obook]
