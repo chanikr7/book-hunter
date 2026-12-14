@@ -1,8 +1,8 @@
 # 📚 ממצאים
 
-**ריצה אחרונה:** 13.12.26 23:38 &nbsp;·&nbsp; **זמינים עכשיו:** 45 עותקים של 17 ספרים מהרשימה
+**ריצה אחרונה:** 14.12.26 16:07 &nbsp;·&nbsp; **זמינים עכשיו:** 45 עותקים של 17 ספרים מהרשימה
 
-- גולדמונד ספרים (חיפה): נבדק ב-13.12 23:38, 11 עותקים תואמים
+- גולדמונד ספרים (חיפה): נבדק ב-14.12 16:06, 11 עותקים תואמים
 - obook / קפה ספר: נבדק ב-11.12 17:08, 18 עותקים תואמים
 - סיפור חוזר: נבדק ב-11.12 17:08, 16 עותקים תואמים
 
@@ -276,8 +276,8 @@
 | SO LONG, AND THANKS FOR ALL THE FISH | Douglas Adams | 25 | Ballantine Books , 2005 | [סיפור חוזר](https://rebooks.org.il/product/so-long-and-thanks-for-all-the-fish-3/), סניף חולון (מרכז הזמנות חולון- איסוף עצמי בלבד) | 23.11.26 09:49 |
 | The Hitchhikers Guide to The Galaxy | Douglas Adams | 25 | Ballantine Books, Pan Books , 1979 | [סיפור חוזר](https://rebooks.org.il/product/the-hitchhikers-guide-to-the-galaxy-5/), סניף באר שבע | 23.11.26 09:49 |
 | LIFE THE ADVENTURE AND EVERYTHING | Douglas Adams | 25 | Pocket Books , 1985 | [סיפור חוזר](https://rebooks.org.il/product/life-the-adventure-and-everything/), סניף חולון (מרכז הזמנות חולון- איסוף עצמי בלבד) | 23.11.26 09:49 |
-| Mostly harmless | Douglas Adams | 25.1 | טוב | [גולדמונד ספרים (חיפה)](https://files.goldmundbooks.com/catalog_cart.html), חיפה, עקרון 6 (שוק תלפיות) | 22.11.26 12:38 |
 | The salmon of doubt: hitchhiking the galaxy one last time | Douglas Adams | 25.1 | טוב | [גולדמונד ספרים (חיפה)](https://files.goldmundbooks.com/catalog_cart.html), חיפה, עקרון 6 (שוק תלפיות) | 13.12.26 23:38 |
+| Mostly harmless | Douglas Adams | 25.1 | טוב | [גולדמונד ספרים (חיפה)](https://files.goldmundbooks.com/catalog_cart.html), חיפה, עקרון 6 (שוק תלפיות) | 22.11.26 12:38 |
 | The ultimate hitchhiker's guide | Douglas Adams | 55.1 | בינוני | [גולדמונד ספרים (חיפה)](https://files.goldmundbooks.com/catalog_cart.html), חיפה, עקרון 6 (שוק תלפיות) | 26.11.26 23:33 |
 
 ## עלובי החיים / ויקטור הוגו
