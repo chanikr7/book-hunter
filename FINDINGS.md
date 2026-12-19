@@ -1,10 +1,10 @@
 # 📚 ממצאים
 
-**ריצה אחרונה:** 19.12.26 14:09 &nbsp;·&nbsp; **זמינים עכשיו:** 53 עותקים של 20 ספרים מהרשימה
+**ריצה אחרונה:** 19.12.26 19:21 &nbsp;·&nbsp; **זמינים עכשיו:** 57 עותקים של 22 ספרים מהרשימה
 
-- ⚠️ גולדמונד ספרים (חיפה): תקלה בבדיקה ב-19.12 14:09 (הנתונים מהבדיקה הקודמת)
-- obook / קפה ספר: נבדק ב-16.12 10:34, 18 עותקים תואמים
-- ⚠️ סיפור חוזר: תקלה בבדיקה ב-16.12 10:34 (הנתונים מהבדיקה הקודמת)
+- גולדמונד ספרים (חיפה): נבדק ב-19.12 19:06, 19 עותקים תואמים
+- obook / קפה ספר: נבדק ב-19.12 19:06, 18 עותקים תואמים
+- סיפור חוזר: נבדק ב-19.12 19:06, 20 עותקים תואמים
 
 ## כל הספרים של Kurt Vonnegut
 
@@ -26,9 +26,13 @@
 
 ## Atlas Shrugged / Ayn Rand
 
-| ✅ זמין | מחבר | מחיר | פרטים | איפה | נמצא לראשונה |
-|---|---|---|---|---|---|
-| Atlas shrugged | Ayn Rand | 25 | signet , 1996 | [סיפור חוזר](https://rebooks.org.il/product/atlas-shrugged-4/), סניף ראשון לציון | 09.11.26 08:39 |
+<details><summary>❌ עותקים שנעלמו (כנראה נמכרו)</summary>
+
+| כותר | חנות | מחיר | נמצא | נעלם |
+|---|---|---|---|---|
+| Atlas shrugged | סיפור חוזר | 25 | 09.11.26 08:39 | 19.12.26 19:21 |
+
+</details>
 
 ## The Rise and Fall of the Third Reich / William L. Shirer
 
@@ -70,6 +74,10 @@
 
 ## Catch-22 / Joseph Heller
 
+| ✅ זמין | מחבר | מחיר | פרטים | איפה | נמצא לראשונה |
+|---|---|---|---|---|---|
+| Catch-22 | Joseph Heller | 25 | a dell book , 1970, 1980 | [סיפור חוזר](https://rebooks.org.il/product/catch-22-7/), סניף תל אביב | 19.12.26 19:21 |
+
 <details><summary>❌ עותקים שנעלמו (כנראה נמכרו)</summary>
 
 | כותר | חנות | מחיר | נמצא | נעלם |
@@ -77,6 +85,12 @@
 | CATCH-22 | סיפור חוזר | 25 | 11.11.26 08:30 | 16.11.26 08:37 |
 
 </details>
+
+## Absalom Absalom! / William Faulkner
+
+| ✅ זמין | מחבר | מחיר | פרטים | איפה | נמצא לראשונה |
+|---|---|---|---|---|---|
+| Absalom Absalom | William Faulkner | 25 | THE MODERN LIBRARY , 1964 | [סיפור חוזר](https://rebooks.org.il/product/absalom-absalom/), סניף גבעתיים | 19.12.26 19:21 |
 
 ## Night / Elie Wiesel
 
@@ -241,6 +255,7 @@
 | ✅ זמין | מחבר | מחיר | פרטים | איפה | נמצא לראשונה |
 |---|---|---|---|---|---|
 | Three Men in a Boat | Jerome K. Jerome | 25 | Penguin Books, Tor , 1994, 2001 | [סיפור חוזר](https://rebooks.org.il/product/three-men-in-a-boat/), סניף אשדוד, חולון (מרכז הזמנות חולון- איסוף עצמי בלבד) | 05.11.26 13:41 |
+| Three men in a boat | Jerome K. Jerome | 25 | עופרים , 2010 | [סיפור חוזר](https://rebooks.org.il/product/three-men-in-a-boat-3/), סניף באר שבע- ביג | 19.12.26 19:21 |
 
 ## Half of a Yellow Sun / Chimamanda Ngozi Adichie
 
@@ -314,6 +329,12 @@
 |---|---|---|---|---|---|
 | Dracula | Bram Stoker | 20.1 | כחדש | [גולדמונד ספרים (חיפה)](https://files.goldmundbooks.com/catalog_cart.html), חיפה, עקרון 6 (שוק תלפיות) | 23.11.26 12:33 |
 
+## Frankenstein / Mary Shelley
+
+| ✅ זמין | מחבר | מחיר | פרטים | איפה | נמצא לראשונה |
+|---|---|---|---|---|---|
+| Frankenstein | Mary Shelley | 25 | Wordsworth Classics , 1993 | [סיפור חוזר](https://rebooks.org.il/product/frankenstein-10/), סניף כפר סבא | 19.12.26 19:21 |
+
 ## The Picture of Dorian Gray / Oscar Wilde
 
 | ✅ זמין | מחבר | מחיר | פרטים | איפה | נמצא לראשונה |
@@ -324,6 +345,7 @@
 
 | ✅ זמין | מחבר | מחיר | פרטים | איפה | נמצא לראשונה |
 |---|---|---|---|---|---|
+| מסביב לעולם בשמונים יום – ספרי מופת בחרוזים | ז'ול וורן, ז'ול ורן | 25 | חברת קלסיקלטת , 2004 | [סיפור חוזר](https://rebooks.org.il/product/%d7%9e%d7%a1%d7%91%d7%99%d7%91-%d7%9c%d7%a2%d7%95%d7%9c%d7%9d-%d7%91%d7%a9%d7%9e%d7%95%d7%a0%d7%99%d7%9d-%d7%99%d7%95%d7%9d-%d7%a1%d7%a4%d7%a8%d7%99-%d7%9e%d7%95%d7%a4%d7%aa-%d7%91%d7%97%d7%a8%d7%95/), סניף אשקלון | 19.12.26 19:21 |
 | מסביב לעולם בשמונים יום | ז'ול ורן (וורן) | 25.2 | טוב | [גולדמונד ספרים (חיפה)](https://files.goldmundbooks.com/catalog_cart.html), חיפה, עקרון 6 (שוק תלפיות) | 18.12.26 14:46 |
 | מסביב לעולם בשמונים יום - מהדורה מוערת ומאוירת | ז'ול ורן (וורן) | 25.2 | טוב | [גולדמונד ספרים (חיפה)](https://files.goldmundbooks.com/catalog_cart.html), חיפה, עקרון 6 (שוק תלפיות) | 18.12.26 07:24 |
 | סביב העולם בשמונים יום | ז'ול ורן (וורן) | 30.2 | טוב | [גולדמונד ספרים (חיפה)](https://files.goldmundbooks.com/catalog_cart.html), חיפה, עקרון 6 (שוק תלפיות) | 18.12.26 07:24 |
@@ -346,7 +368,6 @@
 - DPs: Europe's Displaced Persons 1945-51 / Mark Wyman
 - Seven Pillars of Wisdom / T. E. Lawrence
 - Mother Night / Kurt Vonnegut
-- Absalom Absalom! / William Faulkner
 - East of Eden / John Steinbeck
 - A Confederacy of Dunces / John Kennedy Toole
 - The Dispossessed / Ursula K. Le Guin
@@ -361,7 +382,6 @@
 - The Innocents Abroad / Mark Twain
 - מסעות בנימין / בנימין מטודלה
 - Three Bags Full / Leonie Swann
-- Frankenstein / Mary Shelley
 - Strange Case of Dr Jekyll and Mr Hyde / Robert Louis Stevenson
 - the crime of sylvestre bonnard / Anatole France
 - Lonesome Dove / Larry McMurtry
